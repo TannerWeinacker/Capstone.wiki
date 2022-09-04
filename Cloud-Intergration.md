@@ -1,4 +1,4 @@
-# Cloud Intergration
+# Cloud Integration
 ### Client
 Adam Goldstein
 ### Topic Overview
