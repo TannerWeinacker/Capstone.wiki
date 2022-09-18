@@ -2,4 +2,4 @@ Welcome to the Capstone wiki!
 [[ Cloud Integration ]]  
 [[ Network Monitor ]]  
 # Mind Map  
-![AWS_Integration_Mindmap](https://user-images.githubusercontent.com/70591825/190919950-45eaf83f-b870-4f6f-b7e0-5932ce591f2d.png)
+![AWS_Integration_Mindmap](https://github.com/TannerWeinacker/Capstone/blob/5d32bc3f2264509bce6a239c1d93e00aeffed1a8/AWS_Integration_Mindmap.png)
