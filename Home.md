@@ -4,3 +4,20 @@ Welcome to the Capstone wiki!
 # Mind Map 
 [Mind Map](https://github.com/TannerWeinacker/Capstone/blob/5d32bc3f2264509bce6a239c1d93e00aeffed1a8/AWS_Integration_Mindmap.png) 
 ![AWS_Integration_Mindmap](https://github.com/TannerWeinacker/Capstone/blob/5d32bc3f2264509bce6a239c1d93e00aeffed1a8/AWS_Integration_Mindmap.png)
+
+## Overall Budget
+This will include everything, including how we want to charge (buy in bulk or charge by demand?).
+### Billings Warnings/Notifications/Reports!
+When warnings come in we would like to create an automated script that will shut down the particular box.
+Send reports to admin if critical infrastructure boxes are reaching a limit.
+And determine the overall budgeting
+## Automation within the cloud
+Set up classes in minutes, create accounts with the correct permissions, and manage the boxes that send red flags—all things we would automate.
+### Authorization 2FA?
+Using two-factor authentication will allow for more secure accounts
+## Gateways
+Most likely will have to communicate with Champlain to make sure the integration of a hybrid environment will be all good on their end.
+## Virtual backups/On site backups
+We saw a datastore die last semester with a less than smooth transition to get back up. Using backups would prevent the need to rebuild environments.
+## Cyber Azure?
+Potentially another solution to budget out. Determine if it has better features for our environment
