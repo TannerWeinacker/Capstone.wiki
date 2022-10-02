@@ -80,7 +80,15 @@ To create an SCP you will need to
 * Different classes will require different limitations, so attaching the SCP to OUs will allow for smoother transitions for accounts in classes.
 ## Next Steps
 After the Organization is created, the OUs and SCPs are configured, and the management accounts are added, setting up features and configuring security will be the next steps.
-
+## Useful Links
+**Quotas**  
+https://docs.aws.amazon.com/organizations/latest/userguide/orgs_reference_limits.html  
+**Viewing Organization Details**  
+https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_org_details.html  
+**Enabling Features**  
+https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_org_support-all-features.html  
+**Organization Documentation**
+https://docs.aws.amazon.com/organizations/index.html
 
 
 
