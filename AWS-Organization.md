@@ -88,7 +88,8 @@ https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_org_detai
 **Enabling Features**  
 https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_org_support-all-features.html  
 **Organization Documentation**  
-https://docs.aws.amazon.com/organizations/index.html
-
-
-
+https://docs.aws.amazon.com/organizations/index.html  
+**AD account integration**  
+https://aws.amazon.com/blogs/security/how-to-connect-your-on-premises-active-directory-to-aws-using-ad-connector/  
+**Creating accounts AWS CLI**  
+https://docs.aws.amazon.com/cli/latest/reference/organizations/create-account.html  
