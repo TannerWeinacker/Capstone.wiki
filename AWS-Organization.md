@@ -87,7 +87,7 @@ https://docs.aws.amazon.com/organizations/latest/userguide/orgs_reference_limits
 https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_org_details.html  
 **Enabling Features**  
 https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_org_support-all-features.html  
-**Organization Documentation**
+**Organization Documentation**  
 https://docs.aws.amazon.com/organizations/index.html
 
 
