@@ -78,7 +78,8 @@ To create an SCP you will need to
 * Limiting student accounts
 * Creating and limiting Leahy Center management accounts (Allowing enough privilege to monitor but not too much that they will be able to add features or alter already configured ones)
 * Different classes will require different limitations, so attaching the SCP to OUs will allow for smoother transitions for accounts in classes.
-
+## Next Steps
+After the Organization is created, the OUs and SCPs are configured, and the management accounts are added, setting up features and configuring security will be the next steps.
 
 
 
