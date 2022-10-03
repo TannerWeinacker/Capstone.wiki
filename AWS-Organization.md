@@ -102,6 +102,35 @@ After the Organization is created, the OUs and SCPs are configured, and the mana
 `--region`  
 `--profile`  
 
+# AD Connector
+
+AD connector allows users to sign into AWS applications such as Amazon WorkSpaces, WorkDocs, WorkMail. Join Windows instances through EC2 Launch wizard or through EC2 Simple System Manager API. Also allowing for federated sign-in by mapping AD identities to AWS IAM roles.  
+
+## Prerequisites
+
+VPC needs at least two subnets. Each Subnet must be in a different Availability Zone.  
+There must be a VPN or Direct Connect circuit between the VPC and on-prem environment.  
+Running Windows 2003 or newer.  
+VPC must have default hardware tenancy
+Minimum Ports: 
+> TCP/UDP 53 - DNS  
+> TCP/UDP 88 - Kerberos Authentication  
+> TCP/UDP 389 - LDAP  
+VPC must not be configured with the following endpoints:
+> [Route53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-to-vpc-interface-endpoint.html)   
+> [CloudWatch VPC endpoint](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch-and-interface-VPC.html)  
+> [System Manager VPC](https://docs.aws.amazon.com/systems-manager/latest/userguide/setup-create-vpc.html)  
+> [Security Token Service VPC](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_sts_vpce.html)  
+  
+
+## Features
+
+Take from existing security policies such as password expiration, password history, and account lockout policies.  
+Able to enable MFA if an existing RADIUS infrastructure is on-prem  
+
+Note: If a user is mapped to multiple roles, the user will be presented with a choice at sign-in as to which role they want to assume. The user session is valid for 1 hour.  
+
+
 ## Useful Links
 **Quotas**  
 https://docs.aws.amazon.com/organizations/latest/userguide/orgs_reference_limits.html  
@@ -113,5 +142,8 @@ https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_org_suppo
 https://docs.aws.amazon.com/organizations/index.html  
 **AD account integration**  
 https://aws.amazon.com/blogs/security/how-to-connect-your-on-premises-active-directory-to-aws-using-ad-connector/  
+https://docs.aws.amazon.com/directoryservice/latest/admin-guide/prereq_connector.html  
+**AD Service Ports**  
+https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd772723(v=ws.10)  
 **Creating accounts AWS CLI**  
 https://awscli.amazonaws.com/v2/documentation/api/latest/reference/organizations/create-account.html  
