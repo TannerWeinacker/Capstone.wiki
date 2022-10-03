@@ -80,6 +80,28 @@ To create an SCP you will need to
 * Different classes will require different limitations, so attaching the SCP to OUs will allow for smoother transitions for accounts in classes.
 ## Next Steps
 After the Organization is created, the OUs and SCPs are configured, and the management accounts are added, setting up features and configuring security will be the next steps.
+
+# AWS Account Creation CLI
+#### Create an Acount:
+`aws organizations create-account --email <value> --account-name <value>`
+#### Options
+`--email <string>` Email address must not already be associated with another AWS account  
+
+`--account-name <string>`  
+
+`--role-name <string>` (Optional) IAM role  
+
+`--tags <value>`  Key-> (string) Value -> (string)
+> The Key Identifier, or name, of the tag  
+> The string value associated with the key of the tag  
+> Syntax = "Key=string,Value=string"    
+
+`--iam-user-access-to-billing <value>` Allow/Deny, when set to allow the user gains access to account billing information if they have the required permission  
+> Default is set to ALLOW  
+
+`--region`  
+`--profile`  
+
 ## Useful Links
 **Quotas**  
 https://docs.aws.amazon.com/organizations/latest/userguide/orgs_reference_limits.html  
@@ -92,4 +114,4 @@ https://docs.aws.amazon.com/organizations/index.html
 **AD account integration**  
 https://aws.amazon.com/blogs/security/how-to-connect-your-on-premises-active-directory-to-aws-using-ad-connector/  
 **Creating accounts AWS CLI**  
-https://docs.aws.amazon.com/cli/latest/reference/organizations/create-account.html  
+https://awscli.amazonaws.com/v2/documentation/api/latest/reference/organizations/create-account.html  
