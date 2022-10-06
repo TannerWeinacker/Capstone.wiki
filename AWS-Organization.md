@@ -149,3 +149,5 @@ https://docs.aws.amazon.com/directoryservice/latest/admin-guide/prereq_connector
 https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd772723(v=ws.10)  
 **Creating accounts AWS CLI**  
 https://awscli.amazonaws.com/v2/documentation/api/latest/reference/organizations/create-account.html  
+**Manage Access Keys**  
+https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey  
