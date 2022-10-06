@@ -122,6 +122,8 @@ VPC must not be configured with the following endpoints:
 > [System Manager VPC](https://docs.aws.amazon.com/systems-manager/latest/userguide/setup-create-vpc.html)  
 > [Security Token Service VPC](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_sts_vpce.html)  
   
+# AWS Control Tower
+https://aws.amazon.com/controltower/?org_product_faq_CT&control-blogs.sort-by=item.additionalFields.createdDate&control-blogs.sort-order=desc  
 
 ## Features
 
