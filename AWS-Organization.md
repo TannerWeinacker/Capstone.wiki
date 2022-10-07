@@ -10,7 +10,7 @@ Source: https://docs.aws.amazon.com/organizations/latest/userguide/orgs_tutorial
 After the organization is created, inviting other AWS accounts to join the organization will be needed.  
 1. Navigate to https://console.aws.amazon.com/organizations/v2/home/accounts
 2. Select **Add an AWS account**
-3. Once there invite an existing AWS account, this will prompt for an email or account ID, enter the information needed and send the invitation. 
+3. Once there invite to an existing AWS account, this will prompt for an email or account ID, enter the information needed and send the invitation. 
 4. Once the invitation is sent, the invitee will need to accept the invitation to join the organization
 
 ### Creating member accounts
@@ -25,7 +25,7 @@ Creating a hierarchy for the accounts will allow a more efficient organization o
 1. Navigate to https://console.aws.amazon.com/organizations/v2/home/accounts
 2. Choose the check box next to the Root container.
 3. On the Children tab, choose Actions, and then under the Organizational unit, choose to Create new.
-4. Enter in a name for the specific OU
+4. Enter a name for the specific OU
 5. To move an account into the created OU, select the checkbox next to the OU -> actions -> AWS account -> Move
 #### Usecase
 For cyber.aws, looking at how cyber.local is set up with the AD OUs will be beneficial, meeting with Devin to get some insight on how cyber.local is set up. Since this is a hybrid environment, we will want to make it very similar to on-prem configurations.
@@ -82,7 +82,7 @@ To create an SCP you will need to
 After the Organization is created, the OUs and SCPs are configured, and the management accounts are added, setting up features and configuring security will be the next steps.
 
 # AWS Account Creation CLI
-#### Create an Acount:
+#### Create an Account:
 `aws organizations create-account --email <value> --account-name <value>`
 #### Options
 `--email <string>` Email address must not already be associated with another AWS account  
@@ -104,12 +104,12 @@ After the Organization is created, the OUs and SCPs are configured, and the mana
 
 # AD Connector
 
-AD connector allows users to sign into AWS applications such as Amazon WorkSpaces, WorkDocs, WorkMail. Join Windows instances through EC2 Launch wizard or through EC2 Simple System Manager API. Also allowing for federated sign-in by mapping AD identities to AWS IAM roles.  
+AD connector allows users to sign into AWS applications such as Amazon WorkSpaces, WorkDocs, and WorkMail. Join Windows instances through the EC2 Launch wizard or through EC2 Simple System Manager API. Also allowing for federated sign-in by mapping AD identities to AWS IAM roles.  
 
 ## Prerequisites
 
 VPC needs at least two subnets. Each Subnet must be in a different Availability Zone.  
-There must be a VPN or Direct Connect circuit between the VPC and on-prem environment.  
+There must be a VPN or Direct Connect circuit between the VPC and the on-prem environment.  
 Running Windows 2003 or newer.  
 VPC must have default hardware tenancy
 Minimum Ports: 
@@ -125,6 +125,12 @@ VPC must not be configured with the following endpoints:
 # AWS Control Tower
 https://aws.amazon.com/controltower/?org_product_faq_CT&control-blogs.sort-by=item.additionalFields.createdDate&control-blogs.sort-order=desc  
 
+# AWS Root User
+**To Transfer the root user**
+- Sign in and select the account drop down, from there select account
+- Edit > Account Settings
+- Edit the existing account credentials (Switch to the new account credentials)
+- Save changes and click done
 ## Features
 
 Take from existing security policies such as password expiration, password history, and account lockout policies.  
@@ -151,3 +157,5 @@ https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-serve
 https://awscli.amazonaws.com/v2/documentation/api/latest/reference/organizations/create-account.html  
 **Manage Access Keys**  
 https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey  
+**Root Account**  
+https://aws.amazon.com/premiumsupport/knowledge-center/transfer-aws-account/  
