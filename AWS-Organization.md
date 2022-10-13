@@ -190,3 +190,5 @@ https://awscli.amazonaws.com/v2/documentation/api/latest/reference/organizations
 https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey  
 **Root Account**  
 https://aws.amazon.com/premiumsupport/knowledge-center/transfer-aws-account/  
+**Organization Unit CLI**
+https://docs.aws.amazon.com/cli/latest/reference/organizations/create-organization.html?orgs_product_rc_CLI
