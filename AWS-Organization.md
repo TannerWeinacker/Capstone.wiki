@@ -116,6 +116,10 @@ https://aws.amazon.com/controltower/?org_product_faq_CT&control-blogs.sort-by=it
 - Edit > Account Settings
 - Edit the existing account credentials (Switch to the new account credentials)
 - Save changes and click done
+
+# Well-Architected Labs
+https://www.wellarchitectedlabs.com/  
+
 ## Features
 
 Take from existing security policies such as password expiration, password history, and account lockout policies.  
