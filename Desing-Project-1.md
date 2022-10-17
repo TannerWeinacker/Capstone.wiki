@@ -1,3 +1,3 @@
 [[ AWS Organization]]  
-[[AWS Billing]]
+[[AWS Billing]]  
 [[Account management]]
