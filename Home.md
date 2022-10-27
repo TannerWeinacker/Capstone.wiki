@@ -3,7 +3,7 @@ Welcome to the Capstone wiki!
 [[ Network Monitor ]]  
 [[ Citations ]]   
 # Design Project 1
-[[ Desing Project 1]] 
+[[ Desing Project 1]]  
 [[ Design Project 2]]
 # Economic Concern
 [[ Economic Concern ]]
