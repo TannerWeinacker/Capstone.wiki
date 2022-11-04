@@ -23,13 +23,17 @@ Control over which tag keys and values are set on resources is possible
 # Attribute-based access control (ABAC)
 ABAC allows for better control over which resources a user can modify, use, or delete.  
 
-Including a tag in the `Condition` element of the policy will allow control based on the tag.
+Including a tag in the `Condition` element of the policy will allow control based on the tag.  
+
+**"If you allow or deny users access to resources based on tags, you must consider explicitly denying users the ability to add those tags to or remove them from the same resources. Otherwise, it's possible for a user to circumvent your restrictions and gain access to a resource by modifying its tags."**
+
+## [[Tag resources for billing]]
 
 
 
-## Tags cli
-`CreateTags`  
-`DeleteTags`  
+## Tags cli  
+[`create-tags`](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/ec2/create-tags.html)    
+[`delete-tags` ](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/workspaces/delete-tags.html?highlight=delete%20tags)
 
 
 
@@ -40,3 +44,5 @@ Including a tag in the `Condition` element of the policy will allow control base
 [Tagging for billing](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/cost-alloc-tags.html)  
 [Control Access to EC2 using tags](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/control-access-with-tags.html)  
 [What is ABAC](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction_attribute-based-access-control.html)  
+[Example Policies](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ExamplePolicies_EC2.html)  
+[Filter based on resources and tags](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Using_Filtering.html)  
