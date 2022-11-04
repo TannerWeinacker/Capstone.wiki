@@ -38,7 +38,7 @@ Including a tag in the `Condition` element of the policy will allow control base
 
 
 
-## Helpful Sources  =
+## Helpful Sources  
 [Tagging Best Practices](https://docs.aws.amazon.com/whitepapers/latest/tagging-best-practices/tagging-best-practices.html) 
 [Grant permission to stage resources during creation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/supported-iam-actions-tagging.html)     
 [Tagging for billing](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/cost-alloc-tags.html)  
