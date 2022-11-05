@@ -39,6 +39,9 @@ Including a tag in the `Condition` element of the policy will allow control base
 # Test policies created
 [Test](https://policysim.aws.amazon.com/)
 
+# Amazon Resource Names (ARN)
+https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html
+
 ## Helpful Sources  
 [Tagging Best Practices](https://docs.aws.amazon.com/whitepapers/latest/tagging-best-practices/tagging-best-practices.html)   
 [Grant permission to stage resources during creation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/supported-iam-actions-tagging.html)     
