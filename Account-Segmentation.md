@@ -49,10 +49,10 @@ Including a tag in the `Condition` element of the policy will allow control base
 `arn:partition:service:region:account-id:resource-type:resource-id`   
 
 #### **partition**  
-This is where the resource is located; a partition is a group of AWS Regions. For example:  
-`aws` - AWS Regions
-`aws-us-gov` - AWS GovCloud (US) Regions
-Essentially it is where the resource will be located geographically, if it is not specified as in China or the US, it can be in a region close by not in those countries.
+This is where the resource is located; a partition is a group of AWS Regions. For example:    
+`aws` - AWS Regions  
+`aws-us-gov` - AWS GovCloud (US) Regions  
+Essentially it is where the resource will be located geographically, if it is not specified as in China or the US, it can be in a region close by not in those countries.  
 
 #### **service**  
 **The link in the title brings you to a reference to search for the service names**  
