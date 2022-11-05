@@ -36,7 +36,8 @@ Including a tag in the `Condition` element of the policy will allow control base
 [`delete-tags` ](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/workspaces/delete-tags.html?highlight=delete%20tags)
 
 
-
+# Test policies created
+[Test](https://policysim.aws.amazon.com/)
 
 ## Helpful Sources  
 [Tagging Best Practices](https://docs.aws.amazon.com/whitepapers/latest/tagging-best-practices/tagging-best-practices.html)   
