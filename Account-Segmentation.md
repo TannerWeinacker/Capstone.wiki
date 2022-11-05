@@ -82,4 +82,5 @@ The resource identifier. This can be the name or the ID of the resource or a res
 [Policy Structure](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-policy-structure.html#EC2_ARN_Format)  
 [Condition Keys for EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-policy-structure.html#amazon-ec2-keys)  
 [Actions Defined by EC2](https://docs.aws.amazon.com/service-authorization/latest/reference/list_amazonec2.html#amazonec2-actions-as-permissions)  
-[IAM Groups](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_groups.html)
+[IAM Groups](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_groups.html)  
+[Access Analyzer](https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html)
