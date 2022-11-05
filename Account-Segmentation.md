@@ -54,9 +54,10 @@ This is where the resource is located; a partition is a group of AWS Regions. Fo
 `aws-us-gov` - AWS GovCloud (US) Regions
 Essentially it is where the resource will be located geographically, if it is not specified as in China or the US, it can be in a region close by not in those countries.
 
-#### **[service](https://docs.aws.amazon.com/service-authorization/latest/reference/reference.html)**  
+#### **service**  
 **The link in the title brings you to a reference to search for the service names**  
 The Service identified the AWS product. Example: s3 for Amazon S3, ec2 for Amazon EC2, and so on and so forth.  
+[Reference for Services](https://docs.aws.amazon.com/service-authorization/latest/reference/reference.html)
 
 #### **region**   
 The region code. Example: us-east-1  
