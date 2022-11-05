@@ -46,3 +46,4 @@ Including a tag in the `Condition` element of the policy will allow control base
 [What is ABAC](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction_attribute-based-access-control.html)  
 [Example Policies](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ExamplePolicies_EC2.html)  
 [Filter based on resources and tags](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Using_Filtering.html)  
+[Policy Structure](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-policy-structure.html#EC2_ARN_Format)
