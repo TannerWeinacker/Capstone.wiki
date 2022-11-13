@@ -1,0 +1,30 @@
+# GUI
+![image](https://user-images.githubusercontent.com/70591825/201545723-0d1dfc04-415c-4f6c-9a54-52bf0a26e093.png)  
+1. Search VPC and select "VPC Isolated Cloud Resources"  
+![image](https://user-images.githubusercontent.com/70591825/201545739-80da94de-3384-4c9b-a672-1c3ba9c48d7f.png)  
+2. Once at the VPC dashboard, select "Create VPC"  
+![image](https://user-images.githubusercontent.com/70591825/201545755-d1b566d4-fa51-4b8d-bbbf-de21a745264f.png)  
+- This is the Create VPC landing page  
+![image](https://user-images.githubusercontent.com/70591825/201545761-19195853-05aa-47ac-97f9-0ec3814e30d0.png)  
+3. Under VPC settings select VPC and more  
+### Naming the VPC
+![image](https://user-images.githubusercontent.com/70591825/201545781-f9e142aa-0cff-4d01-aa11-2e076c3a9235.png)  
+4. Enter a name for the VPC
+### IPv4, IPv6 CIDR Block   
+![image](https://user-images.githubusercontent.com/70591825/201545789-ecca2a85-7bad-4565-92df-b73be6359b9d.png)  
+5. What address range and how big do we want it to be? In this section, this is where it would be defined.   
+![image](https://user-images.githubusercontent.com/70591825/201545819-44247e42-ea95-4925-974e-87b0d7349a47.png)  
+- For this example, I chose 10.0.5.0/16
+### Availability Zone
+![image](https://user-images.githubusercontent.com/70591825/201545960-88803c08-e816-417e-9f58-4ecac997acb4.png)
+- For this, I chose to go with one, since we will only need one public and one private network now.   
+#### Subnets  
+![image](https://user-images.githubusercontent.com/70591825/201546112-9439b3c8-a59c-43ab-88c5-e7b19a1c97ea.png)  
+We will be using one Public and one Private   
+![image](https://user-images.githubusercontent.com/70591825/201546157-e7694352-fb59-4750-9c8b-134d18337766.png)  
+I have customized the CIDR blocks for the public and private subnets to distinguish them more.   
+### NAT Gateways and VPC Endpoints
+![image](https://user-images.githubusercontent.com/70591825/201546207-3c70cf4e-e4ac-45e7-95ac-0bdd0a81247c.png)  
+- For now we will keep these at default, none and S3 Gateway. Later we will go in and add a NAT Gateway.  
+### DNS Options
+![image](https://user-images.githubusercontent.com/70591825/201546221-ba00d31d-dc6a-4c7c-b41f-7de47fb80973.png)
