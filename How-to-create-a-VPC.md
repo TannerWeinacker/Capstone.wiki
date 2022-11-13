@@ -61,13 +61,15 @@ Once the routing table is created, we are able to associate it with the Subnet w
 ![image](https://user-images.githubusercontent.com/70591825/201546928-2da88634-a230-4271-926e-bcf6e61034b5.png)  
 
 ## Edit Routes
-For this example, we will connect an Internet Gateway to the public subnet.
+We will connect an Internet Gateway to the public subnet for this example.
 ![image](https://user-images.githubusercontent.com/70591825/201547030-b08d68e3-ec8b-44a4-a05c-904fed0cf1c0.png)  
 - Select Add Route
 ![image](https://user-images.githubusercontent.com/70591825/201547061-326aa0aa-5ecc-4fd0-9174-7fea40df371d.png)  
 - Select 0.0.0.0/0 so that all traffic from this subnet can reach the internet gateway.  
 ![image](https://user-images.githubusercontent.com/70591825/201547084-995a3f36-af15-4de6-90d2-5ddedad10a3c.png)  
-- Select the Internet gateway that was created in the step before  
+- Select the Internet gateway created in the previous step and save the changes.  
+![image](https://user-images.githubusercontent.com/70591825/201547157-fe4f5b66-98a8-4d2b-800c-f46eca1386d9.png)  
+As you can see the new route has been created.  
 
 
 
