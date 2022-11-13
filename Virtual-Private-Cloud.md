@@ -44,5 +44,10 @@ A Virtual Private Cloud is a virtual network that a user creates. This virtual n
 #### Third Party VPN software
 - Amazon allows for the use of a third-party VPN with the use of an EC2 instance. An EC2 instance will be booted up and configured with the VPN software, and if configured to have a public address, can communicate out and allow for connections to be made from a remote network. 
 
+# Why a VPC is useful
+A VPC for cyber.AWS will be useful for many reasons. For example, creating a VPC can allow us to create a VPN in which students can access their AWS machines. A VPC will also allow for test environments, putting machines on a private subnet so that they can communicate internally but not externally.
+- A VPC can be used to subnet students' workstations. Allowing for a class environment to be built all on the same subnet or similar ones.
+- A VPC can be used to create a route from one subnet to the other so students will have to scan the network and find how to pivot for particular classes like Eth Hack.
+
 
 ## [[ How to create a VPC ]]
