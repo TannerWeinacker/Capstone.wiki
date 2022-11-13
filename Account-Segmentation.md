@@ -85,3 +85,4 @@ The resource identifier. This can be the name or the ID of the resource or a res
 [IAM Groups](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_groups.html)  
 [Access Analyzer](https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html)  
 AWS Config
+https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_billing.html?icmpid=docs_iam_console#tutorial-billing-step2
