@@ -33,3 +33,13 @@ We will be using one Public and one Private
 If set up correctly, there should be success all the way through  
 ![image](https://user-images.githubusercontent.com/70591825/201546431-bd7c1529-731a-4b2e-9d22-48dd09ea9e2e.png)  
 
+# Creating a routing table
+![image](https://user-images.githubusercontent.com/70591825/201546499-9de25dc1-c129-41f0-a27f-b773bffbec9c.png)
+- On the VPC dashboard tab, there will be a Route Tables Option, select that to continue  
+![image](https://user-images.githubusercontent.com/70591825/201546522-436094ca-a776-4cb3-ba3e-1b0a3d2d3763.png)    
+- After you are there, select "Create route table"
+![image](https://user-images.githubusercontent.com/70591825/201546555-e8b6642c-341a-469c-ad0d-388547236484.png)  
+- Give the routing table a name, in this step, I am creating a private route table. 
+![image](https://user-images.githubusercontent.com/70591825/201546568-fc66ace1-830c-4bad-be4b-74f746a3bd39.png)  
+- Assign it to the proper VPC, for this example, we are using cyber.aws-vpc
+- Once this is done, select "Create route table"
