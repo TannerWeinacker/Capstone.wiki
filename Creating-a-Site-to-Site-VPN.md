@@ -33,6 +33,23 @@ This step will enable instances in the VPC to reach your customer gateway
 3. Verify  
 ![image](https://user-images.githubusercontent.com/70591825/201549618-f9b1a220-66d2-4c3b-b8dc-159a1362ad95.png)  
 
+## Update Security Groups and Create the Site-to-Site VPN  
+You will want to update the security groups for the instances to allow for ssh, rdp, and ICMP  
+### Creating the Site-to-Site VPN
+1. On the VPC dashboard, select Site-to-Site VPN connections and select create VPN connection  
+![image](https://user-images.githubusercontent.com/70591825/201549694-85bd46bd-b680-4539-8112-ad6265bdc86b.png)  
+![image](https://user-images.githubusercontent.com/70591825/201549714-02cd1054-8b0a-4dd8-a145-62d11632a861.png)  
+2. Name the VPN, Select the Gateway (In this example we used a VPG), and Select a Customer Gateway  
+- Name  
+![image](https://user-images.githubusercontent.com/70591825/201549755-3ea09983-5b9e-49d8-b0d5-5d1ade2f0916.png)  
+- Virtual Private Gateway  
+![image](https://user-images.githubusercontent.com/70591825/201549766-7f0451c5-9ae8-4895-ae34-6a7bcc34b714.png)  
+- Customer Gateway  
+![image](https://user-images.githubusercontent.com/70591825/201549786-2a50f709-566c-439e-8dc0-903ce859cfa8.png)  
+#### If you want, you can edit the tunnel 1 and 2 options, creating a preshared key and the inside IPv4 CIDR block, as well as enabling logging.
+![image](https://user-images.githubusercontent.com/70591825/201549830-4005dc37-8e82-4ff2-a742-52bf81e2c1c8.png)
 
+4. Create VPN Connection and Verify  
+![image](https://user-images.githubusercontent.com/70591825/201549841-f908c7d2-ff88-4742-9e66-b54f234b374d.png)  
 
-
+  
