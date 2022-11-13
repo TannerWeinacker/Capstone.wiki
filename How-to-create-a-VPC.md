@@ -13,18 +13,20 @@
 ### IPv4, IPv6 CIDR Block   
 ![image](https://user-images.githubusercontent.com/70591825/201545789-ecca2a85-7bad-4565-92df-b73be6359b9d.png)  
 5. What address range and how big do we want it to be? In this section, this is where it would be defined.   
-![image](https://user-images.githubusercontent.com/70591825/201545819-44247e42-ea95-4925-974e-87b0d7349a47.png)  
-- For this example, I chose 10.0.5.0/16
+![image](https://user-images.githubusercontent.com/70591825/201546307-4852315e-ff7b-4808-a0ea-cd24afe08ecd.png) 
+- For this example, I chose 10.0.1.0/24
 ### Availability Zone
 ![image](https://user-images.githubusercontent.com/70591825/201545960-88803c08-e816-417e-9f58-4ecac997acb4.png)
 - For this, I chose to go with one, since we will only need one public and one private network now.   
 #### Subnets  
 ![image](https://user-images.githubusercontent.com/70591825/201546112-9439b3c8-a59c-43ab-88c5-e7b19a1c97ea.png)  
 We will be using one Public and one Private   
-![image](https://user-images.githubusercontent.com/70591825/201546157-e7694352-fb59-4750-9c8b-134d18337766.png)  
-I have customized the CIDR blocks for the public and private subnets to distinguish them more.   
+![image](https://user-images.githubusercontent.com/70591825/201546406-9910d590-8874-4477-af43-ae0cf88f8c0a.png)  
 ### NAT Gateways and VPC Endpoints
 ![image](https://user-images.githubusercontent.com/70591825/201546207-3c70cf4e-e4ac-45e7-95ac-0bdd0a81247c.png)  
-- For now we will keep these at default, none and S3 Gateway. Later we will go in and add a NAT Gateway.  
+- For now, we will keep these at default, none, and S3 Gateway. Later we will go in and add a NAT Gateway.  
 ### DNS Options
 ![image](https://user-images.githubusercontent.com/70591825/201546221-ba00d31d-dc6a-4c7c-b41f-7de47fb80973.png)
+# Creat the VPC
+![image](https://user-images.githubusercontent.com/70591825/201546236-d5fddf7c-f39c-4d54-a89c-e4bede4f9fdb.png)  
+- Once all the settings are configured, select "Create VPC"
