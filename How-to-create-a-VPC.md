@@ -29,4 +29,7 @@ We will be using one Public and one Private
 ![image](https://user-images.githubusercontent.com/70591825/201546221-ba00d31d-dc6a-4c7c-b41f-7de47fb80973.png)
 # Creat the VPC
 ![image](https://user-images.githubusercontent.com/70591825/201546236-d5fddf7c-f39c-4d54-a89c-e4bede4f9fdb.png)  
-- Once all the settings are configured, select "Create VPC"
+- Once all the settings are configured, select "Create VPC"  
+If set up correctly, there should be success all the way through  
+![image](https://user-images.githubusercontent.com/70591825/201546431-bd7c1529-731a-4b2e-9d22-48dd09ea9e2e.png)  
+
