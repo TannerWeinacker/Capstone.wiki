@@ -51,4 +51,7 @@ A VPC for cyber.AWS will be useful for many reasons. For example, creating a VPC
 
 # Elastic IP
 An Elastic IP address is a static IPv4 address that can be allocated to your AWS account. The address is yours until it is released and can be assigned to any instance. This address can be associated with a DNS record so that a domain points to an instance.  
-## [[ How to create a VPC ]]
+
+# [[ How to create a VPC ]]
+
+# [[Creating a Site-to-Site VPN]]
