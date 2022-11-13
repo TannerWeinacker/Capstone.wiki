@@ -46,8 +46,9 @@ A Virtual Private Cloud is a virtual network that a user creates. This virtual n
 
 # Why a VPC is useful
 A VPC for cyber.AWS will be useful for many reasons. For example, creating a VPC can allow us to create a VPN in which students can access their AWS machines. A VPC will also allow for test environments, putting machines on a private subnet so that they can communicate internally but not externally.
-- A VPC can be used to subnet students' workstations. Allowing for a class environment to be built all on the same subnet or similar ones.
+- A VPC can be used to subnet students' workstations. Allowing a class environment to be built all on the same subnet or similar ones.
 - A VPC can be used to create a route from one subnet to the other so students will have to scan the network and find how to pivot for particular classes like Eth Hack.
 
-
+# Elastic IP
+An Elastic IP address is a static IPv4 address that can be allocated to your AWS account. The address is yours until it is released and can be assigned to any instance. This address can be associated with a DNS record so that a domain points to an instance.  
 ## [[ How to create a VPC ]]
