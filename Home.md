@@ -4,7 +4,8 @@ Welcome to the Capstone wiki!
 [[ Citations ]]   
 # Design Project 1
 [[ Desing Project 1]]  
-[[ Design Project 2]]
+[[ Design Project 2]]  
+[[Abstract, Problem, and Purpose]]
 # Economic Concern
 [[ Economic Concern ]]
 # Mind Map 
