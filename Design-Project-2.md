@@ -1,3 +1,3 @@
 [[ Account Segmentation ]]  
-[[ Virtual Private Cloud ]]
+[[ Virtual Private Cloud ]]  
 [[Removing an Account]]
