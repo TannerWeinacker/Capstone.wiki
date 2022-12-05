@@ -69,7 +69,7 @@ The ID of the AWS account that owns the resource
 #### resource-id  
 The resource identifier. This can be the name or the ID of the resource or a resource path.
 
-[[Policies]]
+# [[Policies]]
 
 ## Helpful Sources  
 [Tagging Best Practices](https://docs.aws.amazon.com/whitepapers/latest/tagging-best-practices/tagging-best-practices.html)   
