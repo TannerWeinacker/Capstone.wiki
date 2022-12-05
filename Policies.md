@@ -17,10 +17,12 @@ For instances with a student tag, allows students to restart, stop, reboot, atta
  }
  },
  "Resource": [
- "arn:aws:ec2:region:account:instance/*",
- "arn:aws:ec2:region:account:volume/*"
+ "arn:aws:ec2::account:instance/*",
+ "arn:aws:ec2::account:volume/*"
  ],
  "Effect": "Allow"
  }]
 }
 ```
+
+**EC2 does not support sepcifying a Region in the ARN tag, for this section leave it blank `::`**
