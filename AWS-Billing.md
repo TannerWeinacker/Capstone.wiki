@@ -33,6 +33,9 @@ https://aws.amazon.com/savingsplans/
 **Reserved Instances**  
 https://docs.aws.amazon.com/whitepapers/latest/cost-optimization-reservation-models/amazon-ec2-reserved-instances.html?sc_channel=cfm-blog&sc_campaign=choosing-the-aws-pricing-strategy-that-fits-your-business&sc_medium=optimize-and-save&sc_content=cfm-blog&sc_detail=link&sc_outcome=aw&sc_publisher=aws-cfm-talks&trk=choosing-the-aws-pricing-strategy-that-fits-your-business_cfm-blog_link  
 
+
+## [[Consolidated billing]]
+
 [Consolidated Billing](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html)  
   
 
