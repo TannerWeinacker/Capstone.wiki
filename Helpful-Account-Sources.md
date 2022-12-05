@@ -10,3 +10,4 @@
 [Actions Defined by EC2](https://docs.aws.amazon.com/service-authorization/latest/reference/list_amazonec2.html#amazonec2-actions-as-permissions)  
 [IAM Groups](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_groups.html)  
 [Access Analyzer](https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html)  
+[AWS Config](https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_billing.html?icmpid=docs_iam_console#tutorial-billing-step2)
