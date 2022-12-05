@@ -1,9 +1,9 @@
 # Choosing the right pricing strategy
 
-### Savings Plans
+## Savings Plans
 - SPs is a pricing model that can cut costs off of regular On-Demand instances, in exchange for a commitment to use a specific amount of compute power (Measures in $/hour)
 - One to three-year terms
-### Reserved Instances
+## Reserved Instances
 - " It is a billing discount applied to the use of On-Demand Instances in your account. These On-Demand Instances must match certain attributes of the Reserved Instances you purchased to benefit from the billing discount."
 - "Improves the likelihood that the compute capacity you need is available in a specific Availability Zone when you need it."
 
@@ -11,7 +11,7 @@
 ### What is cost explorer?
 A tool that enables a user to view and analyze costs and usage. Viewing data from up to 12 months ago to forecasting the next 12. The longer it is used the more that can be saved. After data is collected, it will recommend Reserved Instances and give a more in-depth view of cost analysis.  
 
-## [[Consolidated billing]]
+# [[Consolidated billing]]
 [Consolidated Billing](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html)  
 
 # Sources
