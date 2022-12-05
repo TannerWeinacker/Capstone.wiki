@@ -73,6 +73,3 @@ The resource identifier. This can be the name or the ID of the resource or a res
 # [[Policies]]
 
 ## [[Helpful Account Sources]]
-
-AWS Config
-https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_billing.html?icmpid=docs_iam_console#tutorial-billing-step2
