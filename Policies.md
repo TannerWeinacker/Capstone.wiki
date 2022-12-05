@@ -20,9 +20,12 @@ AWS supports six types of policies
    * ACLs are used to control which principals in another account can access a resource.
    * ACLs are cross-account permissions policies that grant permissions to the specified principal
 ## Session Policies
-   * 
+   * Session policies limit the permissions that the role or user's identity-based policies grant to the sessions. 
+   * Sessions policies limit permissions for a created session, but do not grant permissions
 
-
+# Serivce control policies
+Service control policies are policies that specify the maximum permissions for the organization or OU.  
+SCP defines a guardrail or sets limits on the actions that the account admin can delegate
 
 # Example Policy
 For instances with student tags, allows students to restart, stop, reboot, attach volumes, and detach volumes.   
