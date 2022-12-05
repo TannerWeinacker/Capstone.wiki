@@ -26,6 +26,10 @@ If cost explorer is enabled at the root level, all members will automatically be
 Management account has access to All Billing and Cost Management information accrued by both the management and member accounts, however, members can only have access to their own cost and usage data.  
 * If an account rejoins an organization that it previously belonged to, the account regains access to its historical cost and usage data.
 * IAM users must be granted explicit permission to view pages regarding billing 
+
+## [[Consolidated billing]]
+[Consolidated Billing](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html)  
+
 # Sources
 https://aws.amazon.com/blogs/aws-cloud-financial-management/cfm-follow-up/
 **Saving Plans**  
@@ -34,8 +38,6 @@ https://aws.amazon.com/savingsplans/
 https://docs.aws.amazon.com/whitepapers/latest/cost-optimization-reservation-models/amazon-ec2-reserved-instances.html?sc_channel=cfm-blog&sc_campaign=choosing-the-aws-pricing-strategy-that-fits-your-business&sc_medium=optimize-and-save&sc_content=cfm-blog&sc_detail=link&sc_outcome=aw&sc_publisher=aws-cfm-talks&trk=choosing-the-aws-pricing-strategy-that-fits-your-business_cfm-blog_link  
 
 
-## [[Consolidated billing]]
 
-[Consolidated Billing](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html)  
   
 
