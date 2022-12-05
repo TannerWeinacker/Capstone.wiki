@@ -10,4 +10,3 @@ Before a member account can be removed there need to be some criteria met.
 ## Effects of removing an account
 * Account is responsible for paying all of its own charges
 * The account is no longer affected by policies from the prior organization
-*
