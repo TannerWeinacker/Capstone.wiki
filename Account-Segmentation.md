@@ -74,3 +74,4 @@ The resource identifier. This can be the name or the ID of the resource or a res
 
 ## [[Helpful Account Sources]]
 https://docs.aws.amazon.com/IAM/latest/UserGuide/access_tags.html
+https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_switch-role-ec2_instance-profiles.html
