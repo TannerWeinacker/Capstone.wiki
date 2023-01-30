@@ -2,7 +2,7 @@ Welcome to the Capstone wiki!
 [[ Cloud Integration ]]  
 [[ Network Monitor ]]  
 [[ Citations ]]   
-# Design Project 1
+# Cyber.AWS
 [[ Desing Project 1]]  
 [[ Design Project 2]]  
 [[Abstract, Problem, and Purpose]]
