@@ -6,6 +6,7 @@ Welcome to the Capstone wiki!
 [[ Desing Project 1]]  
 [[ Design Project 2]]  
 [[Abstract, Problem, and Purpose]]
+[[Weekly Updates]]
 # Economic Concern
 [[ Economic Concern ]]
 # Mind Map 
