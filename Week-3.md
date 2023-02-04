@@ -1,7 +1,3 @@
-Summary of accomplishments, tasks worked on, tasks completed
-Issues encountered and how you addressed them
-Skills acquired or strengthened and lessons learned
-Thoughts/ideas that may impact the next week of work on your Capstone
 # Week 3
 ### Summary
 In week three I have accomplished creating a future plan for the rest of this project. Due to Human error, I have found that AWS Member accounts natively have separate environments. Meaning that this project can be back on track for the original goal. 
