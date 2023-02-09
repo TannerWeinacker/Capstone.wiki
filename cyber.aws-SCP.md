@@ -1,6 +1,9 @@
-# Overview
-On this page, we are creating a guideline and multiple SCP policies that will be useful for our organization.
 <h1 align="Center">Mind Map</h1>
+<p align="center">
+On this page, we are creating a guideline and multiple SCP policies that will be useful for our organization.
+</p>
+
+
 <h2 align="Center">OU Structure</h2>  
 <p align="center">
 <img width="1000" src="https://user-images.githubusercontent.com/70591825/217913455-8d5c9b13-dec9-4c47-89fa-32a0cab94cef.png">
