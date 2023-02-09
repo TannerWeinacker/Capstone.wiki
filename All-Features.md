@@ -34,7 +34,33 @@
 1. Go to the Organizations console as an IAM user (With proper permissions) or the root user
 2. Go to the Settings page and choose **Begin Process**
 3. On the [Enable All Features](https://us-east-1.console.aws.amazon.com/organizations/v2/home/settings) page, acknowledge that there is no going back to Consolidated billing and the process will begin. **The process will only be complete once all of the member accounts have approved the request**
-4. The Enabled all features page will show the status of the request or if your organization has approved the request it will show: 
+4. The Enabled all features page will show the status of the request 
+5. Once the status is approved, you will need to go to Finalize and Finalize the Enable all features. After that is done, it will show: 
 ![image](https://user-images.githubusercontent.com/70591825/217891493-175bff11-5872-4da5-9f3c-f9064d912c69.png)
 
-# AWS CLI & AWS SDKs
+# AWS CLI & AWS SDKs  
+```
+$ aws organizations enable-all-features  
+{  
+    "Handshake": {  
+        "Id": "h-79d8f6f114ee4304a5e55397eEXAMPLE",  
+        "Arn": "arn:aws:organizations::123456789012:handshake/o-aa111bb222/enable_all_features/h-79d8f6f114ee4304a5e55397eEXAMPLE",  
+        "Parties": [  
+            {  
+                "Id": "a1b2c3d4e5",  
+                "Type": "ORGANIZATION"  
+            }  
+        ],  
+        "State": "REQUESTED",  
+        "RequestedTimestamp": "2020-11-19T16:21:46.995000-08:00",     
+        "ExpirationTimestamp": "2021-02-17T16:21:46.995000-08:00",   
+        "Action": "ENABLE_ALL_FEATURES",   
+        "Resources": [   
+            {   
+                "Value": "o-a1b2c3d4e5",   
+                "Type": "ORGANIZATION"   
+            }   
+        ]  
+    }    
+}
+```
