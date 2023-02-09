@@ -61,6 +61,6 @@ Service Control Policy: (SCPs) are organization policies that manage permissions
   
 # Enable/Disable Policy Types
 
-# [[cyber.aws SCP]]
+# [[Cyber.AWS SCP]]
 
 # [[Cyber.AWS OU Structure]]
