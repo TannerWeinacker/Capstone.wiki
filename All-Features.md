@@ -26,3 +26,15 @@
 
 
 # How to enable All Features
+### Minumum permission
+- `organizations:EnableAllFeatures`
+- `organizations:DescribeOrganizations` - Only required when using the Organizations Console
+
+# AWS Management Console
+1. Go to the Organizations console as an IAM user (With proper permissions) or the root user
+2. Go to the Settings page and choose **Begin Process**
+3. On the [Enable All Features](https://us-east-1.console.aws.amazon.com/organizations/v2/home/settings) page, acknowledge that there is no going back to Consolidated billing and the process will begin. **The process will only be complete once all of the member accounts have approved the request**
+4. The Enabled all features page will show the status of the request or if your organization has approved the request it will show: 
+![image](https://user-images.githubusercontent.com/70591825/217891493-175bff11-5872-4da5-9f3c-f9064d912c69.png)
+
+# AWS CLI & AWS SDKs
