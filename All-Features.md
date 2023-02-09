@@ -64,3 +64,6 @@ $ aws organizations enable-all-features
     }    
 }
 ```
+
+## More in regards to accepting requests through CLI & SDKS
+[Source](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_org_support-all-features.html)
