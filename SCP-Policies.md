@@ -14,8 +14,51 @@ Service Control Policy: (SCPs) are organization policies that manage permissions
 * SCPs are inherited by a top-down hierarchy
 * Any explicit Deny statements override any Allow that other SCPs might grant
 # Policy Syntax
+### Example Deny Rule
+```
+{
+	"Version": "2012-10-17",
+	"Statement": [
+		{
+			"Sid": "TaxDeny",
+			"Effect": "Deny",
+			"Action": [
+				"tax:DeleteTaxRegistration",
+				"tax:GetTaxInterview",
+				"tax:GetTaxRegistration",
+				"tax:GetTaxRegistrationDocument",
+				"tax:ListTaxRegistrations",
+				"tax:GetTaxInheritance",
+				"tax:GetExemptions"
+			],
+			"Resource": [
+				"*"
+			]
+		}
+	]
+}
+```
 
 
+### Example Allow Rule
+```
+{
+	"Version": "2012-10-17",
+	"Statement": [
+		{
+			"Sid": "Statement1",
+			"Effect": "Allow",
+			"Action": [
+				"ec2:*"
+			],
+			"Resource": [
+				"*"
+			]
+		}
+	]
+}
+```  
+  
 # Enable/Disable Policy Types
 
 # [[cyber.aws SCP]]
