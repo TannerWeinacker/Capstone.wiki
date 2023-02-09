@@ -18,12 +18,17 @@
 
 **Consolidated Billing**
 > All organizations support this subset of features, which provides basic management tools that you can use to centrally manage the accounts in your organization
+>> Provides shared billing functionality, but does not include more advanced features of AWS Organizations
+>> You can't enable other AWS services to integrate with your organization to work across all of its accounts
+>> Cannot use Policies to restrict what users and roles in the different member accounts can do  
+## Integration with Supported [[AWS services]]
+AWS Services provide an organization-wide level of service that can help perform tasks.  
+**[Trusted Access](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_integrate_services.html)** - Enable a compatible AWS service to perform operations across all of the AWS accounts in the organization.  
 
-## Consolidated Billing features
+**Delegated Administrator** - A compatible AWS service can register an AWS member account in the organization as an administrator for the organization's accounts in that service.  
 
-## Integration with Supported AWS services
+
 ## Organization manangement Policies
-
 
 # How to enable All Features
 ### Minumum permission
