@@ -1,3 +1,4 @@
+** With AWS Organizations you can perform account management activities at scale by consolidating multiple AWS accounts into a single organization**  
 # Setting up an AWS Organization
 ![image](https://user-images.githubusercontent.com/70591825/193474366-9f115c2f-6631-4f60-b287-44b128b597ba.png)  
 Source: https://docs.aws.amazon.com/organizations/latest/userguide/orgs_tutorials_basic.html
