@@ -8,6 +8,7 @@ Welcome to the Capstone wiki!
 [[Abstract, Problem, and Purpose]]  
 [[Weekly Updates]]  
 [[SCP Policies]]  
+[[IAM All Access Account]]
 # Economic Concern
 [[ Economic Concern ]]  
 # Mind Map 
