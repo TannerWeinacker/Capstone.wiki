@@ -1,0 +1,2 @@
+# How will Cyber.AWS use IAM cross-account users
+Cross-account users will be useful to manage student accounts. By making the student accounts the destination and the admin accounts the source, Classroom admins will be able to manage and maintain students' environments without having to log in to a different user, essentially streamlining the processes of management. 
