@@ -20,3 +20,5 @@ Amazon CloudWatch Events | Monitor your AWS resources and the applications that 
 Learn more | Learn more |   |  
 AWS Compute Optimizer | Get AWS compute optimization recommendations. You can analyze all resources that are in your organization's accounts to get optimization recommendations. | Yes | Yes
 
+
+Source: https://docs.aws.amazon.com/organizations/latest/userguide/orgs_integrate_services_list.html
