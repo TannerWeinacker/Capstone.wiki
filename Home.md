@@ -7,6 +7,7 @@ Welcome to the Capstone wiki!
 [[ Design Project 2]]  
 [[Abstract, Problem, and Purpose]]  
 [[Weekly Updates]]  
+[[ Billing ]]  
 [[SCP Policies]]  
 [[IAM All Access Account]]
 # Economic Concern
