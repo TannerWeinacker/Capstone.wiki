@@ -46,3 +46,5 @@ VPC must not be configured with the following endpoints:
 
 - Allow inbound traffic on port 1812  
 - The username between the RADIUS server and the existing directory must be identical  
+
+# AWS Direct Connect
