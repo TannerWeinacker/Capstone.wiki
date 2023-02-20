@@ -9,7 +9,8 @@ Welcome to the Capstone wiki!
 [[Weekly Updates]]  
 [[ Billing ]]  
 [[SCP Policies]]  
-[[IAM All Access Account]]
+[[IAM All Access Account]]  
+[[ Closing an Account ]]
 # Economic Concern
 [[ Economic Concern ]]  
 # Mind Map 
