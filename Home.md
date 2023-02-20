@@ -10,7 +10,8 @@ Welcome to the Capstone wiki!
 [[ Billing ]]  
 [[SCP Policies]]  
 [[IAM All Access Account]]  
-[[ Closing an Account ]]
+[[ Closing an Account ]]  
+[[ Switching Roles ]]
 # Economic Concern
 [[ Economic Concern ]]  
 # Mind Map 
