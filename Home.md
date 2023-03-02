@@ -11,7 +11,8 @@ Welcome to the Capstone wiki!
 [[SCP Policies]]  
 [[IAM All Access Account]]  
 [[ Closing an Account ]]  
-[[ Switching Roles ]]
+[[ Switching Roles ]]  
+[[ AWS Systems Manager]]
 # Economic Concern
 [[ Economic Concern ]]  
 # Mind Map 
