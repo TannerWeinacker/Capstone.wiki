@@ -44,6 +44,8 @@ Using IAM roles, a trust relationship can be configured between a trusting accou
 
 # [[ Switching Roles ]]
 
+# [[ Creating Roles ]]
+
 # [[Cyber.AWS Usecase]]
 
 # Sources:
