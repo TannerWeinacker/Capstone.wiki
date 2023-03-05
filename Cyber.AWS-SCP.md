@@ -120,3 +120,26 @@ Below are going to be some of the ideas for SCP that will prevent students/admin
   ]
 }
 ```
+
+### Prevent Account Leaving the Organization
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Deny",
+            "Action": [
+                "organizations:DeregisterAccount"
+            ],
+            "Resource": [
+                "*"
+            ],
+            "Condition": {
+                "StringEquals": {
+                    "aws:PrincipalArn": "arn:aws:iam::111111111111:root"
+                }
+            }
+        }
+    ]
+}
+```
