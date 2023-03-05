@@ -20,6 +20,9 @@ Welcome to the Capstone wiki!
 [[ IAM users & Roles tagging]]
 
 
+# Automation
+[[ Potential Scripts ]]
+
 # Economic Concern
 [[ Economic Concern ]]  
 # Mind Map 
