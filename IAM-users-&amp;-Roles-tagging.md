@@ -47,6 +47,36 @@ This example shows an identity-based policy that allows any user in the account 
 # [[Cyber.AWS Use case]]
 
 # Potential way to allow users actions for resources based off of PincipleTags
-https://aws.amazon.com/blogs/security/control-access-to-aws-resources-by-using-the-aws-organization-of-iam-principals/
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "AllowGetObject",
+            "Effect": "Allow",
+            "Principal": {
+				"AWS":[
+						"arn:aws:iam::094697565664:user/Casey",
+                        "arn:aws:iam::094697565664:user/David",
+                        "arn:aws:iam::094697565664:user/Tom",
+                        "arn:aws:iam::094697565664:user/Michael",
+                        "arn:aws:iam::094697565664:user/Brenda",
+                        "arn:aws:iam::094697565664:user/Lisa",
+                        "arn:aws:iam::094697565664:user/Norman",
+                        "arn:aws:iam::094697565646:user/Steve",
+                        "arn:aws:iam::087695765465:user/Douglas",
+                        "arn:aws:iam::087695765465:user/Michelle"
+]
+},
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::2018-Financial-Data/*",
+            "Condition": {"StringEquals": 
+                             {"aws:PrincipalOrgID": [ "o-yyyyyyyyyy" ]}
+                         }
+        }
+    ]
+}
+```
+[Source](https://aws.amazon.com/blogs/security/control-access-to-aws-resources-by-using-the-aws-organization-of-iam-principals/)
 
 [Source](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_iam-tags.html)
