@@ -2,6 +2,9 @@
 ![image](https://user-images.githubusercontent.com/70591825/222985784-1f6c8677-4f25-43d7-99dd-a1a6449afbfb.png)
 
 # SCP Policy that will prevent a user from being deleted
+![image](https://user-images.githubusercontent.com/70591825/222987127-110093f2-b034-46df-be52-89772c493cbc.png)  
+
+
 ```
 {
 	"Version": "2012-10-17",
@@ -19,7 +22,7 @@
 				"iam:DeleteSSHPublicKey"
 			],
 			"Resource": [
-				"arn:aws:iam::*:user/${aws:PrincipleTag/rootAccountID}/*"
+				"arn:aws:iam::*:user/${aws:PrincipleTag/296704428774}/*"
 			],
 			"Condition": {
 				"StringNotEquals": {
@@ -30,3 +33,6 @@
 	]
 }
 ```
+
+- The Resource is looking at if any user has the PrincipleTag with the value "296704428774"
+- The Condition is looking to see if the string does not equal the principle tag, they are not able to do any of the actions listed above
