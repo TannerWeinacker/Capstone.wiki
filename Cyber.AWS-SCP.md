@@ -20,5 +20,103 @@ Below are going to be some of the ideas for SCP that will prevent students/admin
 - [ ] Zero Billing Access
 - [ ] Cannot leave the organization
 
-# Links to created SCP
+# Templates of Created SCP
+### Allowed Billing 
+```
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "Statement1",
+      "Effect": "Allow",
+      "Action": [
+        "billing:*",
+        "aws-portal:*",
+        "consolidatedbilling:*"
+      ],
+      "Resource": [
+        "*"
+      ]
+    }
+  ]
+}
+```   
 
+### Denied Billing
+```
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "Statement1",
+      "Effect": "Deny",
+      "Action": [
+        "billing:*",
+        "aws-portal:*",
+        "consolidatedbilling:*"
+      ],
+      "Resource": [
+        "*"
+      ]
+    }
+  ]
+}
+```
+
+### Organization Full View
+```
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "Statement1",
+      "Effect": "Allow",
+      "Action": [
+        "organizations:*"
+      ],
+      "Resource": [
+        "*"
+      ]
+    }
+  ]
+}
+```
+
+### Prevent IAM Account Deletion
+```
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "DenyIAMAccountDeletion",
+      "Effect": "Deny",
+      "Action": [
+        "iam:DeleteUser",
+        "iam:DeleteAccountAlias"
+      ],
+      "Resource": [
+        "arn:aws:iam::296704428774:user/alice"
+      ]
+    }
+  ]
+}
+``` 
+
+### Prevent Role Deletion
+```
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "DenyPolicyDeletion",
+      "Effect": "Deny",
+      "Action": [
+        "iam:DeleteRole"
+      ],
+      "Resource": [
+        "arn:aws:iam::495810764335:role/Allow_Admin"
+      ]
+    }
+  ]
+}
+```
