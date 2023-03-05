@@ -134,11 +134,6 @@ Below are going to be some of the ideas for SCP that will prevent students/admin
             "Resource": [
                 "*"
             ],
-            "Condition": {
-                "StringEquals": {
-                    "aws:PrincipalArn": "arn:aws:iam::111111111111:root"
-                }
-            }
         }
     ]
 }
