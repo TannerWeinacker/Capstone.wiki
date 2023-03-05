@@ -46,4 +46,7 @@ This example shows an identity-based policy that allows any user in the account 
 
 # [[Cyber.AWS Use case]]
 
+# Potential way to allow users actions for resources based off of PincipleTags
+https://aws.amazon.com/blogs/security/control-access-to-aws-resources-by-using-the-aws-organization-of-iam-principals/
+
 [Source](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_iam-tags.html)
