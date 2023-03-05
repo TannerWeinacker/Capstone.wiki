@@ -9,13 +9,17 @@ Welcome to the Capstone wiki!
 [[Weekly Updates]]  
 [[ Billing ]]  
 [[SCP Policies]]  
-[[IAM All Access Account]]  
-[[ Closing an Account ]]  
-[[ Switching Roles ]]  
+[[ Closing an Account ]]   
 [[ AWS Systems Manager]]  
 [[ CloudFormation ]]  
 
-[[ IAM Infrastructure ]]
+## IAM Infrastructure
+[[ IAM Infrastructure ]]  
+[[IAM All Access Account]]   
+[[ Switching Roles ]]   
+[[ IAM users & Roles tagging]]
+
+
 # Economic Concern
 [[ Economic Concern ]]  
 # Mind Map 
