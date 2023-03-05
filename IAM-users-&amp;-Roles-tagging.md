@@ -37,6 +37,8 @@ Controlling access to users or roles resources based on their tags can be done w
 }
 ```
 
+This example shows an identity-based policy that allows any user in the account to view the group membership for any user as long as they are in the same project.
+
 </details>  
 
 ## Any part of the authorization process
