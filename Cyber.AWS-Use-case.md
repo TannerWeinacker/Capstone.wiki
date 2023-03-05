@@ -2,7 +2,8 @@
 ![image](https://user-images.githubusercontent.com/70591825/222985784-1f6c8677-4f25-43d7-99dd-a1a6449afbfb.png)
 
 # SCP Policy that will prevent a user from being deleted
-![image](https://user-images.githubusercontent.com/70591825/222987127-110093f2-b034-46df-be52-89772c493cbc.png)  
+![image](https://user-images.githubusercontent.com/70591825/222987581-037e85a7-0bef-4ee7-814d-371a07061e11.png)
+
 
 
 ```
@@ -26,7 +27,7 @@
 			],
 			"Condition": {
 				"StringNotEquals": {
-					"aws:PrincipalTag/296704428774": "false"
+					"aws:PrincipalTag/296704428774": "296704428774"
 				}
 			}
 		}
