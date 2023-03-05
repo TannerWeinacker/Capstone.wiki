@@ -13,7 +13,9 @@ Welcome to the Capstone wiki!
 [[ Closing an Account ]]  
 [[ Switching Roles ]]  
 [[ AWS Systems Manager]]  
-[[ CloudFormation ]]
+[[ CloudFormation ]]  
+
+[[ IAM Infrastructure ]]
 # Economic Concern
 [[ Economic Concern ]]  
 # Mind Map 
