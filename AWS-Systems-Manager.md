@@ -22,6 +22,17 @@ In Systems Manager, you will choose an action to perform on resources.
 - View the health of nodes using Fleet Manager
 - Run Commands using the Run Command to remotely manage the configuration of managed nodes
 
+
+**Operations Management**
+- Incident Manager
+- Explorer 
+- OpsCenter
+- CloudWatch Dashboards 
+
+
+**Shared Resources**  
+Systems Manager Document (SSM) defines the actions that Systems Manager performs
+- Documents can be expressed in JSON or YAML, and include steps and parameters that you specify.
 ### What are [Nodes](https://docs.aws.amazon.com/systems-manager/latest/userguide/managed_instances.html)
 Nodes are any machines configured for AWS Systems Manager
 - This can be an EC2 Instance; AWS IoT Greengrass core devices; and on-prem servers, edge devices, and virtual machines
