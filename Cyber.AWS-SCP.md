@@ -138,3 +138,26 @@ Below are going to be some of the ideas for SCP that will prevent students/admin
     ]
 }
 ```
+
+### Allow Only Specific AMI to be used
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "AllowEC2InstanceCreationWithSpecificAMI",
+            "Effect": "Allow",
+            "Action": [
+                "ec2:RunInstances",
+                "ec2:DescribeImages"
+            ],
+            "Resource": "*",
+            "Condition": {
+                "ForAnyValue:StringEquals": {
+                    "ec2:ImageId": "ami-0123456789abcdef"
+                }
+            }
+        }
+    ]
+}
+```
