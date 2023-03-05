@@ -3,8 +3,9 @@ Tags can be attached to the IAM resource, passed in requests, or attached to the
 - Controlling accesses based on tags are used with the condition element of a policy. 
 - Users and Roles can be both a resource and principal
 
-**Example:**  
-> you can write a policy that allows a user to list the groups for a user. This operation is allowed only if the user making the request (the principal) has the same project=blue tag as the user they're trying to view. In this example, the user can view the group membership for any user, including themselves, as long as they are working on the same project.
+<details><summary>Example</summary>  
+you can write a policy that allows a user to list the groups for a user. This operation is allowed only if the user making the request (the principal) has the same project=blue tag as the user they're trying to view. In this example, the user can view the group membership for any user, including themselves, as long as they are working on the same project.
+</details>
 
 # What can be controlled using tags
 
@@ -17,7 +18,9 @@ Controlling access to users or roles resources based on their tags can be done w
 `aws:PrincipalTag/key-name` is used to specify what tags must be attached to the IAM user or role before the request is allowed
 - You can control what the principal is allowed to do based on the tags attached to that person's identity.
 
-**Example:**  
+<details><summary>Example</summary>  
+
+
 ```
 {
     "Version": "2012-10-17",
@@ -33,6 +36,8 @@ Controlling access to users or roles resources based on their tags can be done w
         }]
 }
 ```
+
+</details>  
 
 ## Any part of the authorization process
 `aws:TagKeys` used to control whether specific tag keys can be used on a resource, in a request, or a principal. 
