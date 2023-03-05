@@ -18,3 +18,12 @@ When you close an account, you are ensuring that no charges can accrue under tha
 
 > A closed AWS account is no longer visible in your organization
 > AWS accounts are no longer eligible for reinstatement
+
+
+![image](https://user-images.githubusercontent.com/70591825/222990959-8f3733d6-853b-4c67-835a-90583cc340e5.png)  
+
+![image](https://user-images.githubusercontent.com/70591825/222990972-3bdbed8f-5413-4f2d-8a3c-76f761e5d96a.png)  
+
+![image](https://user-images.githubusercontent.com/70591825/222990993-92fa6138-5d70-4573-9bd1-0e351c6460bb.png)  
+
+
