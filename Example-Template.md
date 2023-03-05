@@ -237,3 +237,5 @@ Outputs:
     Description: Security group with no ingress rule
     Value: !Ref NoIngressSecurityGroup
 ```
+
+[Source](https://docs.aws.amazon.com/codebuild/latest/userguide/cloudformation-vpc-template.html)
