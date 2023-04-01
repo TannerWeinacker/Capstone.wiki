@@ -24,6 +24,9 @@ Welcome to the Capstone wiki!
 # Automation
 [[ Potential Scripts ]]
 
+# Site-to-Site Active Directory
+[[ Windows Server 2019 Core ]]
+
 # Economic Concern
 [[ Economic Concern ]]  
 # Mind Map 
