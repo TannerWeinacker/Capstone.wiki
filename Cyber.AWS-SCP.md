@@ -160,4 +160,54 @@ Below are going to be some of the ideas for SCP that will prevent students/admin
         }
     ]
 }
+```   
+
+### Prevent users from deleting certain machines
+**This can be used to create infrastructure machines with a tag of Production or Infrastructure and regular users would not be able to delete them**  
+```
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "DenyDeleteProductionAndInfrastructureResources",
+      "Effect": "Deny",
+      "Action": [
+        "ec2:TerminateInstances",
+        "s3:DeleteBucket",
+        "s3:DeleteObject",
+        "rds:DeleteDBInstance"
+      ],
+      "Resource": "*",
+      "Condition": {
+        "ForAnyValue:StringEquals": {
+          "aws:TagKeys": [
+            "environment",
+            "infrastructure"
+          ]
+        }
+      }
+    }
+  ]
+}
+```  
+
+
+### Only Allow connection from Champlain network
+**This policy will not be used since it defeats the purpose of having cyber.AWS be accessible from everywhere**  
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": "Needs an action",
+            "Resource": "*",
+            "Condition": {
+                "IpAddress": {
+                    "aws:SourceIp": "Needs to be public"
+                }
+            }
+        }
+    ]
+}
 ```
