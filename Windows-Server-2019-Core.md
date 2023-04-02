@@ -18,6 +18,14 @@
 `Get-VpnS2SInterface`  
 
 
+# Creating a Managed Microsoft AD directory in AWS
+
+# Estalbishing a trust relations (Using forest-level trust)
+
+# Configure AWS Managed AD Directory as a domain controller (Read Only)
+
+# Configure DNS
+
 # What is Direct Access
 [[ Direct Access ]]
 
