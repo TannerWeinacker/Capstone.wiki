@@ -33,7 +33,9 @@ Welcome to the Capstone wiki!
 [[ Economic Concern ]]  
 # Mind Map 
 [Mind Map](https://github.com/TannerWeinacker/Capstone/blob/5d32bc3f2264509bce6a239c1d93e00aeffed1a8/AWS_Integration_Mindmap.png) 
-![AWS_Integration_Mindmap](https://github.com/TannerWeinacker/Capstone/blob/5d32bc3f2264509bce6a239c1d93e00aeffed1a8/AWS_Integration_Mindmap.png)
+![AWS_Integration_Mindmap](https://github.com/TannerWeinacker/Capstone/blob/5d32bc3f2264509bce6a239c1d93e00aeffed1a8/AWS_Integration_Mindmap.png)  
+
+![Ad_Concept_Integration](https://github.com/TannerWeinacker/Capstone/blob/d30c54fd31cd3fe6b8661262057aaff6684d0d75/AD_Integration.drawio.png)
 
 ## Overall Budget
 This will include everything, including how we want to charge (buy in bulk or charge by demand?).
