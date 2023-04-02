@@ -46,8 +46,7 @@ This will only connect if the Domain can be seen by the VPC. That is why you wil
 
 
 # Estalbishing a trust relations (Using forest-level trust)
-
-# Configure AWS Managed AD Directory as a domain controller (Read Only)
+https://learn.microsoft.com/en-us/answers/questions/61615/setup-of-trust-relationship-between-2-domains
 
 # Configure DNS
 
