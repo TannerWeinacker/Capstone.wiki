@@ -24,10 +24,10 @@ We will want to use AD connector since we are trying to accomplish the following
 
 ## Setup on AWS
 
-1. Go to the Directory Service in AWS
+1. Go to the Directory Service in AWS  
 ![image](https://user-images.githubusercontent.com/70591825/229372718-6caa0e4f-184b-47cc-a0c2-6a1ba0121e44.png)  
 
-2. Set up a AD Connector
+2. Set up a AD Connector  
 ![image](https://user-images.githubusercontent.com/70591825/229372916-959f41de-b831-4c39-aa7f-12dd5c741389.png)  
 
 ![image](https://user-images.githubusercontent.com/70591825/229372897-87b048d2-e6ed-4b73-8f14-daf9dc003362.png)    
@@ -35,12 +35,12 @@ We will want to use AD connector since we are trying to accomplish the following
 3. Select a small or large directory size. In this example we are going to select Large  
 ![image](https://user-images.githubusercontent.com/70591825/229372938-9d32ab4e-ed52-42d7-a30a-769fec99f057.png)  
 
-4. Select the VPC with Subnet Preference
+4. Select the VPC with Subnet Preference  
 ![image](https://user-images.githubusercontent.com/70591825/229372972-7a7fde3b-67e3-4d39-af5b-b5a7f656af45.png)   
 Subnet Preferences (You will need to select two different subnets)    
 ![image](https://user-images.githubusercontent.com/70591825/229373001-e5b35dc1-2c5c-4571-a901-88fd6884d485.png)  
 
-5. Enter the information for your Domain Controller
+5. Enter the information for your Domain Controller  
 ![image](https://user-images.githubusercontent.com/70591825/229373063-4dec7e32-f483-4a54-82d2-8b048eee221e.png)  
 This will only connect if the Domain can be seen by the VPC. That is why you will want to create a VPN connection before you start this.  
 
