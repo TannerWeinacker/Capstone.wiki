@@ -12,7 +12,8 @@ Welcome to the Capstone wiki!
 [[ Closing an Account ]]   
 [[ AWS Systems Manager]]  
 [[ CloudFormation ]]  
-[[ Directory Service ]]
+[[ Directory Service ]]  
+[[ Tags ]]
 
 ## IAM Infrastructure
 [[ IAM Infrastructure ]]  
