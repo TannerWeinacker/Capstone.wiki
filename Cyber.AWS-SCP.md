@@ -191,6 +191,38 @@ Below are going to be some of the ideas for SCP that will prevent students/admin
 }
 ```  
 
+### Prevent Users from adding or deleting Infrastructure and Production Tags
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "DenyTagInfrastructureAndProduction",
+            "Effect": "Deny",
+            "Action": [
+                "ec2:CreateTags",
+                "ec2:DeleteTags",
+                "s3:PutBucketTagging",
+                "s3:DeleteBucketTagging",
+                "sqs:TagQueue",
+                "sqs:UntagQueue"
+            ],
+            "Resource": "*",
+            "Condition": {
+                "ForAnyValue:StringEquals": {
+                    "aws:TagKeys": [
+                        "Infrastructure",
+                        "Production"
+                    ]
+                }
+            }
+        }
+    ]
+}
+
+```
+
+
 
 ### Only Allow connection from Champlain network
 **This policy will not be used since it defeats the purpose of having cyber.AWS be accessible from everywhere**  
