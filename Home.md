@@ -25,7 +25,8 @@ Welcome to the Capstone wiki!
 [[ Potential Scripts ]]
 
 # Site-to-Site Active Directory
-[[ Windows Server 2019 Core ]]
+[[ Windows Server 2019 Core ]]  
+[[ RADIUS ]]
 
 # Economic Concern
 [[ Economic Concern ]]  
