@@ -55,6 +55,7 @@ Outputs:
     Value: !GetAtt CloudClassUser1.Arn
     Description: The ARN of the CloudClassUser1 IAM user.
 ```
-
 # Breakdown 
-`sts:AssumeRole` is an action that will allow a user or resource to assume a specific IAM role in order to temporarily obtain its permissions. 
+`CloudClassGroup` This defines the group that the user will be added to.  
+`- !Ref CloudClassGroup` is referencing the CloudClassGroup resources defined above, and will take the type and group name to add the user to that specific group.
+ 
