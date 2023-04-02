@@ -58,4 +58,7 @@ Outputs:
 # Breakdown 
 `CloudClassGroup` This defines the group that the user will be added to.  
 `- !Ref CloudClassGroup` is referencing the CloudClassGroup resources defined above, and will take the type and group name to add the user to that specific group.
- 
+
+
+### Reference
+https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-user.html
