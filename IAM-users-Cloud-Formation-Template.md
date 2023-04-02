@@ -1,42 +1,59 @@
+# Using Cloud formation to create a new IAM user account
+## Example Syntax in YAML
+```
+Type: AWS::IAM::User
+Properties: 
+  Groups: 
+    - String
+  LoginProfile: 
+    LoginProfile
+  ManagedPolicyArns: 
+    - String
+  Path: String
+  PermissionsBoundary: String
+  Policies: 
+    - Policy
+  Tags: 
+    - Tag
+  UserName: String
+```
+## Example Syntax in JSON
+```
+{
+  "Type" : "AWS::IAM::User",
+  "Properties" : {
+      "Groups" : [ String, ... ],
+      "LoginProfile" : LoginProfile,
+      "ManagedPolicyArns" : [ String, ... ],
+      "Path" : String,
+      "PermissionsBoundary" : String,
+      "Policies" : [ Policy, ... ],
+      "Tags" : [ Tag, ... ],
+      "UserName" : String
+    }
+}
+
+```
+
+### Based off of the YAML template, this is a cloud formation script to create new users
 ```
 ---
 AWSTemplateFormatVersion: 2010-09-09
 Resources:
-  CloudClassRole:
-    Type: 'AWS::IAM::Role'
+  CloudClassGroup:
+    Type: 'AWS::IAM::Group'
     Properties:
-      AssumeRolePolicyDocument:
-        Version: '2012-10-17'
-        Statement:
-          - Effect: Allow
-            Principal:
-              Service: ec2.amazonaws.com
-            Action: sts:AssumeRole
-      ManagedPolicyArns:
-        - 'arn:aws:iam::aws:policy/AmazonEC2ReadOnlyAccess'
-      Path: '/'
-      RoleName: 'CloudClassRole'
-
-  CloudClassUser:
+      GroupName: CloudClass
+  CloudClassUser1:
     Type: 'AWS::IAM::User'
     Properties:
-      UserName: 'CloudClassUser'
-  CloudClassUserPolicy:
-    Type: 'AWS::IAM::Policy'
-    Properties:
-      PolicyName: 'CloudClassUserPolicy'
-      PolicyDocument:
-        Version: '2012-10-17'
-        Statement:
-          - Effect: Allow
-            Action:
-              - 'ec2:DescribeInstances'
-              - 'ec2:DescribeSecurityGroups'
-              - 'ec2:DescribeSubnets'
-              - 'ec2:DescribeVpcs'
-            Resource: '*'
-      Roles:
-        - !Ref CloudClassRole
+      UserName: CloudClassUser1
+      Groups:
+        - !Ref CloudClassGroup
+Outputs:
+  CloudClassUser1Arn:
+    Value: !GetAtt CloudClassUser1.Arn
+    Description: The ARN of the CloudClassUser1 IAM user.
 ```
 
 # Breakdown 
