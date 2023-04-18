@@ -18,7 +18,7 @@ Resources:
                   - 'iam:ListAccessKeys'
                   - 'iam:GetUser'
 # Account ID will be defined by the organization member that is running this template. 
-                Resource: !Sub 'arn:aws:iam::${AWS::AccountId}:user/${AWS::StackName}-user'
+                Resource: '*'
               - Effect: Allow
                 Action:
                   - 'iam:GetLoginProfile'
