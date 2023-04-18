@@ -7,5 +7,8 @@ We will use to create VPCs and instances for cloud classes and other big tasks f
 ## Example creation of VPC using cloud formation
 [[ Example Template ]] 
 
+## Test template for Creating IAM users
+[[ IAM Template ]]
+
 ## Deploying User accounts using Cloud Formation
 [[ IAM users Cloud Formation Template ]]
