@@ -17,6 +17,7 @@ Resources:
                   - 'iam:CreateAccessKey'
                   - 'iam:ListAccessKeys'
                   - 'iam:GetUser'
+# Account ID will be defined by the organization member that is running this template. 
                 Resource: !Sub 'arn:aws:iam::${AWS::AccountId}:user/${AWS::StackName}-user'
               - Effect: Allow
                 Action:
@@ -31,6 +32,7 @@ Resources:
           Value: !Sub '${AWS::StackName}-user'
   IAMAccessKey:
     Type: AWS::IAM::AccessKey
+# DependsOn is a proptery that can be used to specify dependencies between resources in templates. In this example, this DependsOn will call back to the IAMUser Defined above
     DependsOn: IAMUser
     Properties:
       UserName: !Ref IAMUser
