@@ -5,6 +5,7 @@ Resources:
   IAMUser:
     Type: AWS::IAM::User
     Properties:
+#!Sub is a substitution that will take the value of the stack that is being created. This will make the username unique
       UserName: !Sub '${AWS::StackName}-user'
       Policies:
         - PolicyName: !Sub '${AWS::StackName}-user-policy'
@@ -45,3 +46,5 @@ Outputs:
     Export:
       Name: !Sub '${AWS::StackName}-user-secret-access-key'
 ```
+
+Some of these things will need to be defined like user-secret-access-key and other resources
