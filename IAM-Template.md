@@ -19,25 +19,11 @@ Resources:
                 Resource: !Sub 'arn:aws:iam::${AWS::AccountId}:user/${AWS::StackName}-user'
               - Effect: Allow
                 Action:
-                  - 'iam:DeleteAccessKey'
-                  - 'iam:UpdateAccessKey'
-                  - 'iam:ChangePassword'
                   - 'iam:GetLoginProfile'
-                  - 'iam:ListGroupsForUser'
                   - 'iam:ListMFADevices'
                   - 'iam:ListSSHPublicKeys'
-                  - 'iam:ListServiceSpecificCredentials'
-                  - 'iam:UploadSSHPublicKey'
-                  - 'iam:UploadServerCertificate'
-                  - 'iam:UpdateSSHPublicKey'
-                  - 'iam:UpdateServerCertificate'
-                  - 'iam:DeleteSSHPublicKey'
-                  - 'iam:DeleteUser'
-                  - 'iam:DeleteUserPolicy'
-                  - 'iam:DetachUserPolicy'
                   - 'iam:ListAttachedUserPolicies'
                   - 'iam:ListGroups'
-                  - 'iam:RemoveUserFromGroup'
                 Resource: '*'
       Tags:
         - Key: Name
