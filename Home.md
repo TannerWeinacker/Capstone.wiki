@@ -23,7 +23,8 @@ Welcome to the Capstone wiki!
 
 
 # Automation
-[[ Potential Scripts ]]
+[[ Potential Scripts ]]  
+[[ System Manager Automation ]]
 
 # Site-to-Site Active Directory
 [[ Windows Server 2019 Core ]]  
