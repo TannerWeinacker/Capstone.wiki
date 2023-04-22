@@ -1,3 +1,4 @@
+# Consolidated Billing
 Consolidated billing is an AWS organization feature that allows for consolidated billing and payment for multiple AWS accounts.
 * The management account pays the charges of all of the member accounts
 * Consolidated billing can be set up with no extra charge
