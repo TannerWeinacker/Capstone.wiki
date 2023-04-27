@@ -14,6 +14,7 @@ Welcome to the Capstone wiki!
 [[ CloudFormation ]]  
 [[ Directory Service ]]  
 [[ Tags ]]
+[[Firewall]]
 
 ## IAM Infrastructure
 [[ IAM Infrastructure ]]  
