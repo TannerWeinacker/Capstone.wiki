@@ -13,8 +13,9 @@ Welcome to the Capstone wiki!
 [[ AWS Systems Manager]]  
 [[ CloudFormation ]]  
 [[ Directory Service ]]  
-[[ Tags ]]
-[[Firewall]]
+[[ Tags ]]  
+[[Firewall]]  
+[[Gameplan for next year]]
 
 ## IAM Infrastructure
 [[ IAM Infrastructure ]]  
